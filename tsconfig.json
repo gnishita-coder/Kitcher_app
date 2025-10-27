@@ -1,3 +1,46 @@
+// {
+//   "compilerOptions": {
+
+//     "jsx": "react-native",   
+   
+//     "target": "es2016",                                 
+//     /* Modules */
+//     "module": "commonjs",                                
+
+         
+      
+//     "esModuleInterop": true,                  
+//     // "preserveSymlinks": true,                       
+//     "forceConsistentCasingInFileNames": true,           
+
+//     /* Type Checking */
+//     "strict": true,                                     
+//     // "noImplicitAny": true,                        
+             
+//     "skipLibCheck": true      
+                
+//   }
+// }
+
+
 {
-  "extends": "@react-native/typescript-config/tsconfig.json"
+  "compilerOptions": {
+     "jsx": "react-jsx",
+    "target": "esnext",
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "esnext",
+    "lib": ["esnext"],
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true
+
+  },
+  "exclude": ["node_modules", "babel.config.js", "metro.config.js", "jest.config.js"]
+  
 }
+
